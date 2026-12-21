@@ -18,18 +18,8 @@
   <a href="https://github.com/NOVA-hack/Nova"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=0&amp;r=Nova&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=0&amp;r=Nova&amp;mode=light" alt="Nova" width="49%"></picture></a>&nbsp;<a href="https://github.com/Dakshupadhyay-byte/Smart-Waste-Segregator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=1&amp;r=Smart-Waste-Segregator&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=1&amp;r=Smart-Waste-Segregator&amp;mode=light" alt="Smart-Waste-Segregator" width="49%"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Dakshupadhyay-byte/Policy-Contract">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=2&amp;r=Policy-Contract&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=2&amp;r=Policy-Contract&amp;mode=light" alt="Policy-Contract" width="49%">
-    </picture>
-  </a>&nbsp;<a href="https://github.com/Dakshupadhyay-byte/Job-Application-Tracker">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=3&amp;r=Job-Application-Tracker&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=3&amp;r=Job-Application-Tracker&amp;mode=light" alt="Job-Application-Tracker" width="49%">
-    </picture>
-  </a>
+<p>
+  <a href="https://github.com/Dakshupadhyay-byte/Policy-Contract"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=2&amp;r=Policy-Contract&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=2&amp;r=Policy-Contract&amp;mode=light" alt="Policy-Contract" width="49%"></picture></a>&nbsp;<a href="https://github.com/Dakshupadhyay-byte/Job-Application-Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=3&amp;r=Job-Application-Tracker&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=dakshupadhyay-byte&amp;skin=blueprint-cad&amp;i=3&amp;r=Job-Application-Tracker&amp;mode=light" alt="Job-Application-Tracker" width="49%"></picture></a>
 </p>
 
 <p>
