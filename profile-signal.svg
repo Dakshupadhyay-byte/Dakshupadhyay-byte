@@ -1,0 +1,78 @@
+<!-- profile-signal: generated stats card -->
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-labelledby="title desc">
+  <title id="title">Profile Signal</title>
+  <desc id="desc">1 stars, 49 contributions, 6 repos, 1 followers</desc>
+  <defs>
+    <linearGradient id="base" x2="0.95" y2="1">
+      <stop stop-color="#121a24"/><stop offset=".56" stop-color="#0d1015"/><stop offset="1" stop-color="#151920"/>
+    </linearGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#5296db" stop-opacity=".56"/><stop offset="1" stop-color="#367ab6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="green">
+      <stop stop-color="#34ad5c" stop-opacity=".5"/><stop offset="1" stop-color="#319757" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purple">
+      <stop stop-color="#a179e5" stop-opacity=".56"/><stop offset="1" stop-color="#9563db" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyan">
+      <stop stop-color="#18b4cd" stop-opacity=".37"/><stop offset="1" stop-color="#1895b4" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="outline"><rect width="860" height="260" rx="20"/></clipPath>
+  </defs>
+  <style>
+    text {font-family:system-ui,"Segoe UI",Arial,sans-serif}
+    .label {font-size:12px;font-weight:650;letter-spacing:1px;fill:#b9c1cc}
+    .value {font-weight:800;letter-spacing:-.8px}
+    @media (prefers-reduced-motion:no-preference) {
+      .bar {transform-origin:20px 0;animation:grow 1s cubic-bezier(.18,.75,.25,1) backwards}
+      .lights {animation:shift 8s ease-in-out infinite alternate}
+      .spark {animation:pulse 3.6s ease-in-out infinite alternate}
+    }
+    @keyframes grow {from {transform:scaleX(0)} to {transform:scaleX(1)}}
+    @keyframes shift {to {transform:translate(14px,-5px);opacity:.8}}
+    @keyframes pulse {to {opacity:.3}}
+  </style>
+  <g clip-path="url(#outline)">
+    <rect width="860" height="260" fill="url(#base)"/>
+    <g class="lights">
+      <ellipse cx="153" cy="42" rx="191" ry="122" fill="url(#blue)"/>
+      <ellipse cx="659" cy="30" rx="230" ry="122" fill="url(#green)"/>
+      <ellipse cx="442" cy="270" rx="230" ry="104" fill="url(#purple)"/>
+      <ellipse cx="813" cy="217" rx="174" ry="113" fill="url(#cyan)"/>
+    </g>
+    <rect x="28" y="27" width="804" height="206" rx="19" fill="#06090e" fill-opacity=".44" stroke="#36465a" stroke-opacity=".8"/>
+    <rect x=".75" y=".75" width="858.5" height="258.5" rx="20" fill="none" stroke="#334861" stroke-width="1.5"/>
+    <circle class="spark" cx="834" cy="33" r="4" fill="#58a6ff" opacity=".92"/>
+  </g>
+  <text x="46" y="61" font-size="29" font-weight="850" letter-spacing="-1" fill="#ecf3fb" stroke="#ecf3fb" stroke-width=".8" stroke-linejoin="round" textLength="196" lengthAdjust="spacingAndGlyphs">Profile Signal</text>
+  <text x="46" y="84" font-size="14" font-weight="500" letter-spacing=".65" fill="#a4b2c0">GitHub stats</text>
+  <g transform="translate(32 92)">
+    <rect x="0.5" y="0.5" width="183" height="123" rx="18" fill="#090c11" fill-opacity=".73" stroke="#33455b" stroke-width="1.5"/>
+    <text x="20" y="34" class="label">Stars</text>
+    <text x="20" y="74" class="value" font-size="36" fill="#58a6ff" stroke="#58a6ff" stroke-width="1.1" stroke-linejoin="round">1</text>
+    <rect x="20" y="95" width="144" height="7" rx="3.5" fill="#ffffff" opacity=".105"/>
+    <rect class="bar" x="20" y="95" width="8" height="7" rx="3.5" fill="#58a6ff" style="animation-delay:0ms"/>
+  </g>
+  <g transform="translate(239 92)">
+    <rect x="0.5" y="0.5" width="183" height="123" rx="18" fill="#090c11" fill-opacity=".73" stroke="#33455b" stroke-width="1.5"/>
+    <text x="20" y="34" class="label">Contributions</text>
+    <text x="20" y="74" class="value" font-size="36" fill="#22cce6" stroke="#22cce6" stroke-width="1.1" stroke-linejoin="round">49</text>
+    <rect x="20" y="95" width="144" height="7" rx="3.5" fill="#ffffff" opacity=".105"/>
+    <rect class="bar" x="20" y="95" width="144.0" height="7" rx="3.5" fill="#22cce6" style="animation-delay:80ms"/>
+  </g>
+  <g transform="translate(446 92)">
+    <rect x="0.5" y="0.5" width="183" height="123" rx="18" fill="#090c11" fill-opacity=".73" stroke="#33455b" stroke-width="1.5"/>
+    <text x="20" y="34" class="label">Repos</text>
+    <text x="20" y="74" class="value" font-size="36" fill="#bd8aff" stroke="#bd8aff" stroke-width="1.1" stroke-linejoin="round">6</text>
+    <rect x="20" y="95" width="144" height="7" rx="3.5" fill="#ffffff" opacity=".105"/>
+    <rect class="bar" x="20" y="95" width="17.63" height="7" rx="3.5" fill="#bd8aff" style="animation-delay:160ms"/>
+  </g>
+  <g transform="translate(653 92)">
+    <rect x="0.5" y="0.5" width="183" height="123" rx="18" fill="#090c11" fill-opacity=".73" stroke="#33455b" stroke-width="1.5"/>
+    <text x="20" y="34" class="label">Followers</text>
+    <text x="20" y="74" class="value" font-size="36" fill="#3fb950" stroke="#3fb950" stroke-width="1.1" stroke-linejoin="round">1</text>
+    <rect x="20" y="95" width="144" height="7" rx="3.5" fill="#ffffff" opacity=".105"/>
+    <rect class="bar" x="20" y="95" width="8" height="7" rx="3.5" fill="#3fb950" style="animation-delay:240ms"/>
+  </g>
+</svg>
